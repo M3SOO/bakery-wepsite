@@ -87,7 +87,7 @@ html {
   background-position: center center;
   background-size: cover;
   width: 100vw;
-  height: 100vh;
+  height: 650px;
   padding-top: 20px;
 }
 
@@ -228,7 +228,7 @@ html {
 }
 
 .landing-contint p:first-child {
-  margin-top: 20%;
+  margin-top: 10%;
   margin-bottom: 30px;
   font-size: 20px;
 }
@@ -253,7 +253,6 @@ html {
     flex-direction: column;
   }
   .landing-contint p:first-child {
-    margin-top: 10%;
     margin-bottom: 15px;
     font-size: 18px;
   }
